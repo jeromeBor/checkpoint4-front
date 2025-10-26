@@ -1,0 +1,3 @@
+module.exports=[68747,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(99785);a.n(d("[project]/animal-album-front/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},80674,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(99785);a.n(d("[project]/animal-album-front/node_modules/next/dist/client/components/builtin/global-error.js"))},13702,a=>{"use strict";a.i(68747);var b=a.i(80674);a.n(b)}];
+
+//# sourceMappingURL=732d1_next_dist_client_components_builtin_global-error_5e56196c.js.map
